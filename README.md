@@ -1,4 +1,4 @@
-# couchdb
+# <img src="./logo.svg" alt="" width="32" height="32"> couchdb
 
 [CouchDB](https://couchdb.apache.org) template for Runway. Document database
 with an HTTP/JSON API, the Fauxton web UI, and multi-master replication.
