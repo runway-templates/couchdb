@@ -4,7 +4,7 @@
 with an HTTP/JSON API, the Fauxton web UI, and multi-master replication.
 Syncs with PouchDB in the browser.
 
-Single node with persistence on a volume. CouchDB 3.5.3.
+Single node with persistence on a volume. CouchDB 3.5.4.
 
 > [!TIP]
 > Found a problem, or have an idea for this template?

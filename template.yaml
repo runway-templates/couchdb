@@ -29,7 +29,7 @@ inputs:
 
 services:
   - name: couchdb
-    image: "r.planetary-quantum.com/docker-hub-proxy/library/couchdb:3.5.3"
+    image: "r.planetary-quantum.com/docker-hub-proxy/apache/couchdb:3.5.4"
 
     # /opt/couchdb/etc is not on the volume, so config is rebuilt on every
     # start. Like the image entrypoint does for COUCHDB_SECRET, add the UUID
